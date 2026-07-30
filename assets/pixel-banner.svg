@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Evangeline Pixel AI Architect</title>
+  <desc id="desc">A cream and rose pixel-art banner with an AI crystal tower.</desc>
+  <rect width="1200" height="320" fill="#fffaf0"/>
+  <g fill="#fff4d6">
+    <rect x="0" y="0" width="40" height="40"/><rect x="80" y="0" width="40" height="40"/><rect x="160" y="0" width="40" height="40"/>
+    <rect x="40" y="40" width="40" height="40"/><rect x="120" y="40" width="40" height="40"/><rect x="200" y="40" width="40" height="40"/>
+    <rect x="960" y="240" width="40" height="40"/><rect x="1040" y="240" width="40" height="40"/><rect x="1120" y="240" width="40" height="40"/>
+    <rect x="1000" y="280" width="40" height="40"/><rect x="1080" y="280" width="40" height="40"/><rect x="1160" y="280" width="40" height="40"/>
+  </g>
+  <rect x="18" y="18" width="1164" height="284" fill="none" stroke="#76587b" stroke-width="8"/>
+  <rect x="30" y="30" width="1140" height="260" fill="none" stroke="#f27fa8" stroke-width="4"/>
+  <rect x="70" y="68" width="18" height="18" fill="#f27fa8"/>
+  <rect x="94" y="68" width="18" height="18" fill="#ffd166"/>
+  <rect x="118" y="68" width="18" height="18" fill="#63b6cf"/>
+  <text x="70" y="146" fill="#352f44" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="58" font-weight="700" letter-spacing="4">EVANGELINE</text>
+  <text x="74" y="191" fill="#8d4265" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="25" font-weight="700" letter-spacing="3">PIXEL AI ARCHITECT</text>
+  <text x="74" y="234" fill="#66576f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="17" letter-spacing="1">MULTI-AGENT SYSTEMS / MODEL INTELLIGENCE / INFINITE TOWER</text>
+  <g transform="translate(930 54)">
+    <rect x="34" y="212" width="184" height="18" fill="#76587b"/>
+    <rect x="58" y="178" width="136" height="34" fill="#dcf5ee" stroke="#352f44" stroke-width="6"/>
+    <rect x="76" y="132" width="100" height="46" fill="#e2f2f7" stroke="#352f44" stroke-width="6"/>
+    <rect x="94" y="84" width="64" height="48" fill="#ffe7ec" stroke="#352f44" stroke-width="6"/>
+    <rect x="112" y="36" width="28" height="48" fill="#ffd166" stroke="#352f44" stroke-width="6"/>
+    <rect x="116" y="0" width="20" height="28" fill="#f27fa8"/>
+    <rect x="24" y="72" width="18" height="18" fill="#63b6cf"/>
+    <rect x="208" y="104" width="18" height="18" fill="#79c99e"/>
+    <rect x="2" y="148" width="12" height="12" fill="#ffd166"/>
+    <rect x="232" y="42" width="12" height="12" fill="#f27fa8"/>
+    <rect x="112" y="148" width="28" height="30" fill="#8d4265"/>
+  </g>
+</svg>

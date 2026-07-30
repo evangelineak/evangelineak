@@ -1,0 +1,22 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*token*
+*secret*
+*credential*
+client_secret*.json
+credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local/editor/build files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
+dist/
+*.log
